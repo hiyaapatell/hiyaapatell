@@ -76,7 +76,7 @@ I enjoy turning messy, complex problems into experiences that feel intuitive, us
 ## 🔴 03 / HOW I WORK — THE DESIGN LAPS
 
 <div align="center">
-<img src="./assets/design-laps.svg" alt="Question, Research, Design, Test, Refine" width="100%" />
+<img src="https://raw.githubusercontent.com/hiyaapatell/hiyaapatell/main/assets/design-laps.svg" alt="Question, Research, Design, Test, Refine" width="100%" />
 </div>
 
 **Question the obvious** → Understand real people → Explore possibilities → Put ideas in their hands → Learn and iterate.
