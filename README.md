@@ -57,10 +57,6 @@ I enjoy turning messy, complex problems into experiences that feel intuitive, us
 </tr>
 <tr>
 <td width="330" valign="top">
-<a href="https://devpatel122003.com"><strong>💻 Portfolio Website</strong></a><br/>
-<sub>UI/UX · Development</sub>
-</td>
-<td width="330" valign="top">
 <a href="https://hiyaapatell.github.io/between.nyc/"><strong>🗺️ BETWEEN.NYC</strong></a><br/>
 <sub>Interactive NYC Exploration</sub>
 </td>
@@ -68,14 +64,10 @@ I enjoy turning messy, complex problems into experiences that feel intuitive, us
 <a href="https://hiyaapatell.github.io/citypulse/"><strong>🌆 CityPulse</strong></a><br/>
 <sub>City Discovery · Web App</sub>
 </td>
-</tr>
-<tr>
 <td width="330" valign="top">
 <a href="https://hiyaapatell.github.io/studyflow/"><strong>📚 StudyFlow</strong></a><br/>
 <sub>Study Dashboard · Focus Timer</sub>
 </td>
-<td width="330" valign="top"></td>
-<td width="330" valign="top"></td>
 </tr>
 </table>
 
